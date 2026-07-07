@@ -1,0 +1,57 @@
+.search{
+    color: gray;
+    text-decoration: none;
+    
+    
+}
+
+.search:hover{
+    color: white;
+}
+
+
+.call{
+    border: none;
+    transition-property: padding;
+  transition-duration: 0.3s;
+}
+
+.call:hover{
+    padding: 9px 9px;
+    background-color: rgb(237, 232, 232);
+    box-shadow: 1px 1px 1px rgb(black);
+}
+
+
+.photo:hover{
+padding: 9px 9px;
+background-color: rgb(237, 232, 232);
+}
+
+.photos{
+width:100%;
+height:200px;
+object-fit:cover;
+transition:0.3s;
+padding-bottom: 10px;
+}
+
+.card{
+overflow:hidden;
+}
+
+.card:hover .photos{
+transform:scale(1.05);
+}
+
+@media(max-width:992px){
+.photos{
+height:220px;
+}
+}
+
+@media(max-width:768px){
+.photos{
+height:200px;
+}
+}
