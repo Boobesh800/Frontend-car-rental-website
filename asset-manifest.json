@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/Frontend-car-rental-website/static/css/main.c2e46b0e.css",
-    "main.js": "/Frontend-car-rental-website/static/js/main.86a0e165.js",
+    "main.js": "/Frontend-car-rental-website/static/js/main.0a861aa7.js",
     "static/js/453.43a5fe21.chunk.js": "/Frontend-car-rental-website/static/js/453.43a5fe21.chunk.js",
     "index.html": "/Frontend-car-rental-website/index.html",
     "main.c2e46b0e.css.map": "/Frontend-car-rental-website/static/css/main.c2e46b0e.css.map",
-    "main.86a0e165.js.map": "/Frontend-car-rental-website/static/js/main.86a0e165.js.map",
+    "main.0a861aa7.js.map": "/Frontend-car-rental-website/static/js/main.0a861aa7.js.map",
     "453.43a5fe21.chunk.js.map": "/Frontend-car-rental-website/static/js/453.43a5fe21.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.c2e46b0e.css",
-    "static/js/main.86a0e165.js"
+    "static/js/main.0a861aa7.js"
   ]
 }
