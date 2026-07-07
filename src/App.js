@@ -1,6 +1,6 @@
 
 import App1 from './App1'
-import{ BrowserRouter, Route, Routes }from 'react-router-dom'
+import{ HashRouter, Route, Routes }from 'react-router-dom'
 import '../node_modules/bootstrap/dist/css/bootstrap.min.css'
 import '../node_modules/bootstrap/dist/js/bootstrap.bundle.js'
 import App0 from './App0';
@@ -15,7 +15,7 @@ export default function App() {
   return (
     <div>
 
-      <BrowserRouter>
+      <HashRouter>
         <Routes>
      
         <Route path='/' element={<App2></App2>}></Route>
@@ -28,7 +28,7 @@ export default function App() {
          <Route path='/Admin/' element={<Admin></Admin>}></Route>
          <Route path='/Adminpage/' element={<Adminpage></Adminpage>}></Route>
         </Routes>
-        </BrowserRouter>
+        </HashRouter>
     </div>
   )
 }
